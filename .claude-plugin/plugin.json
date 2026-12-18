@@ -1,7 +1,7 @@
 {
   "name": "thesis-skills",
-  "version": "1.0.0",
-  "description": "Portable thesis writing, literature, research, citations, LaTeX, presentations, and PDF conversion skills.",
+  "version": "2.0.0",
+  "description": "Portable thesis writing, literature, research, citations, LaTeX, and presentation skills.",
   "author": {"name": "Hashim Karim"},
   "homepage": "https://github.com/hashimkarim/thesis-skills",
   "repository": "https://github.com/hashimkarim/thesis-skills",

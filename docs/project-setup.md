@@ -57,7 +57,7 @@ The LaTeX skill is optional and does not provide a university template.
 Install project-local copies with `--project`, commit the skill folders, and
 include a shareable brief. Keep private papers, data, comments, and credentials
 out of the public skill repository. Each collaborator still needs their chosen
-assistant, and only PDF conversion needs the optional Marker dependencies.
+assistant. PDF conversion is the separate convert-pdfs-to-markdown skill.
 
 Personal preferences can remain in the collaborator's own assistant settings.
 Project instructions and explicit task scope take precedence over the generic

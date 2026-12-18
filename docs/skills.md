@@ -25,7 +25,8 @@ Show the conversion plan, convert the new files, and check representative pages.
 ```
 
 The helper preserves source files, extracts referenced images, and records source
-checksums and settings. QA is a separate step. See [conversion](pdf-conversion.md).
+checksums and settings. QA is a separate step. The converter is a separate
+skill: [convert-pdfs-to-markdown](https://github.com/hashimkarim/convert-pdfs-to-markdown).
 
 ## Literature review
 
@@ -85,4 +86,4 @@ claim to have rendered a deck when it produced only content.
 Read and check literature before using it to support an argument. Review the
 research logic before polishing an unsupported conclusion. Apply LaTeX mechanics
 after the substantive text is settled. For a small task, use only the relevant
-skill; this is a toolbox, not a mandatory seven-step process.
+skill; this is a toolbox, not a mandatory six-step process.

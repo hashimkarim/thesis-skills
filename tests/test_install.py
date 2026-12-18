@@ -116,9 +116,6 @@ class InstallationTests(unittest.TestCase):
         shutil.rmtree(moved)
         project2 = self.project.with_name("Another machine")
         self.project.rename(project2)
-        script = project2 / ".agents/skills/convert-pdfs-to-markdown/scripts/convert.py"
-        result = subprocess.run([sys.executable, str(script), "--help"], capture_output=True)
-        self.assertEqual(result.returncode, 0, result.stderr)
         self.assertIn("upstream improvement", (project2 / ".agents/skills/thesis-writing/SKILL.md").read_text())
 
     def test_symlink_target_is_backed_up_without_editing_its_source(self):

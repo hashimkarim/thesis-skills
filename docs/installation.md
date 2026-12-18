@@ -2,7 +2,7 @@
 
 Use the Python installer for either assistant, or the Claude Code plugin for
 Claude. Both methods load the same `skills/` content. Installing a skill adds
-instructions and helpers; it does not execute the PDF converter or change your
+instructions and helpers; it does not change your
 manuscript, agent configuration, shell profile, or Python environment.
 
 ## Python installer
@@ -49,7 +49,7 @@ python3 install.py --agent codex --skill thesis-writing --skill thesis-citations
 python3 install.py --list
 ```
 
-`--skill` is repeatable; leaving it out selects all seven. Individual skills are
+`--skill` is repeatable; leaving it out selects all six. Individual skills are
 self-contained, including their references, scripts, and license. No sibling
 skill must be installed. Copies contain no links back to this checkout.
 
@@ -126,8 +126,8 @@ skills unless you intentionally want both plain and namespaced entries.
   when replacement with a backup is intended.
 - **Permission denied:** choose a user-writable directory or fix ownership. No
   part of the installer needs to run as administrator.
-- **PDF conversion fails:** skill installation and Marker availability are
-  separate. See [PDF conversion](pdf-conversion.md).
+- **PDF conversion:** the converter is a separate skill; see
+  [convert-pdfs-to-markdown](https://github.com/hashimkarim/convert-pdfs-to-markdown).
 - **Desktop/web Claude differs:** this package targets Claude Code's filesystem
   and plugin interfaces. A copied personal skill does not automatically install
   into a hosted account. Use that product's supported import workflow separately.

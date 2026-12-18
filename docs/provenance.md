@@ -6,7 +6,6 @@ guidance rather than the thesis, its literature collection, or private feedback.
 | Content | Origin and treatment |
 | --- | --- |
 | `thesis-writing` and its manuscript guide | Adapted from the maintainer's custom skill; preserved narrative, voice, source-checking, and evidence guidance; removed personal paths, field-specific requirements, and private document references |
-| `convert-pdfs-to-markdown` and Marker helpers | Adapted from the maintainer's custom conversion workflow; made dry runs lightweight, plans portable, names collision-aware, assets relative, and replacements recoverable |
 | Research, citation, and presentation skills | Focused reusable workflows developed from the existing writing skill's research, source, and presentation guidance |
 | Literature-review and LaTeX skills | Companion workflows authored for this portable package |
 | Installer, project brief, tests, CI, documentation, and banner | Authored for this repository |
